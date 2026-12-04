@@ -22,7 +22,6 @@
 #         n=n//10
 #     return sum
 # print(digit_sum(1234))
-
 # # exercise3
 #
 # def alternate_case(s):
@@ -36,27 +35,27 @@
 #
 # alternate_case("hello world")
 
-# exercise4
-import turtle
-def draw_polygon(t, sides, length):
-    for i in range(sides):
-        t.fd(length)
-        t.left(360/sides)
-
-
-t = turtle.Turtle()
-wn = turtle.Screen()
-wn.bgcolor("lightgreen")
-t.pensize(3)
-color_list = ["red","yellow","blue"]
-for i in range(3):
-    t.penup()
-    t.goto(-150+i*120,0)
-    t.pendown()
-    t.color(color_list[i])
-    draw_polygon(t, i+3, 60)
-
-wn.exitonclick()
+# # exercise4
+# import turtle
+# def draw_polygon(t, sides, length):
+#     for i in range(sides):
+#         t.fd(length)
+#         t.left(360/sides)
+#
+#
+# t = turtle.Turtle()
+# wn = turtle.Screen()
+# wn.bgcolor("lightgreen")
+# t.pensize(3)
+# color_list = ["red","yellow","blue"]
+# for i in range(3):
+#     t.penup()
+#     t.goto(-150+i*120,0)
+#     t.pendown()
+#     t.color(color_list[i])
+#     draw_polygon(t, i+3, 60)
+#
+# wn.exitonclick()
 
 # # exercise 5
 # import turtle
