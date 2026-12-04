@@ -44,7 +44,7 @@
 # print(is_prime(17))
 
 # # -- exercise_5 --
-#
+
 # def reverse(s):
 #     result = ""
 #     for char in s:
@@ -90,5 +90,5 @@
 #         if ch.lower() not in result.lower():
 #             result = result + ch
 #     return result
-#
+
 # print(remove_dups("HeLlo World!"))

@@ -19,7 +19,7 @@
 # print("Grade is ", gradeMark(mark))
 
 # import turtle
-#
+
 # def chooseColor(height):
 #     if height >= 200:
 #         return "red"
@@ -27,7 +27,7 @@
 #         return "yellow"
 #     else:
 #         return "green"
-#
+
 # def drawBar(t, height,gap):
 #     t.penup()
 #     t.left(90)
@@ -36,7 +36,7 @@
 #     t.backward(height + gap)
 #     t.right(90)
 #     t.pendown()
-#
+
 #     t.fillcolor(chooseColor(height))
 #     t.begin_fill()
 #     t.left(90)
@@ -47,96 +47,98 @@
 #     t.forward(height)
 #     t.left(90)
 #     t.end_fill()
-#
+
 # def barChart(data):
 #     max_height = max(data)
 #     num_bars = len(data)
 #     border = 10
 #     gap = (max_height + border) / 25
-#
+
 #     wn = turtle.Screen()
 #     wn.bgcolor("lightgreen")
 #     right = 40 * num_bars + border
 #     top = max_height + 4 + border
 #     wn.setworldcoordinates(-border, -border, right, top)
-#
+
 #     t = turtle.Turtle()
 #     t.color("blue")
 #     t.pensize(3)
-#
+
 #     for height in data:
 #         drawBar(t, height, gap)
-#
+
 #     wn.exitonclick()
-#
+
 # data = [48, 117, 200, 240, 160, 260, 220]
 # barChart(data)
 
-# import turtle
-#
-# def chooseColor(height):
-#     if height >= 200:
-#         return "red"
-#     elif height >= 100:
-#         return "yellow"
-#     else:
-#         return "green"
-#
-# def drawBar(t, height,gap):
-#     if(height >= 0):
-#         labelY = height + gap
-#     else:
-#         labelY = gap
-#
-#     t.penup()
-#     t.left(90)
-#     t.forward(height + gap)
-#     t.write(" " + str(height))
-#     t.backward(height + gap)
-#     t.right(90)
-#     t.pendown()
-#
-#     t.fillcolor(chooseColor(height))
-#     t.begin_fill()
-#     t.left(90)
-#     t.forward(height)
-#     t.right(90)
-#     t.forward(40)
-#     t.right(90)
-#     t.forward(height)
-#     t.left(90)
-#     t.end_fill()
-#
-# def barChart(data):
-#     max_height = max(data)
-#     min_height = min(data)
-#     num_bars = len(data)
-#     border = 10
-#     gap = (max_height + border) / 25
-#
-#     wn = turtle.Screen()
-#     wn.bgcolor("lightgreen")
-#     right = 40 * num_bars + border
-#     top = max_height + 4 + border
-#     bottom = min(min_height,0) - border
-#
-#     wn.setworldcoordinates(-border, bottom, right, top)
-#
-#     t = turtle.Turtle()
-#     t.color("blue")
-#     t.pensize(3)
-#
-#     for height in data:
-#         drawBar(t, height, gap)
-#
-#     wn.exitonclick()
-#
-# data = [48, -117, 200, -240, 160, -260, 220]
-# barChart(data)
+import turtle
 
-import math
+def chooseColor(height):
+    if height < 0:
+        height = -1 * height
+    if height >= 200:
+        return "red"
+    elif height >= 100:
+        return "yellow"
+    else:
+        return "green"
 
-def findHypo (side1, side2):
-    hypotenuse = (side1**2 + side2**2)** 0.5
-    return hypotenuse
-print (findHypo(3,4))
+def drawBar(t, height,gap):
+    if(height >= 0):
+        labelY = height + gap
+    else:
+        labelY = gap
+
+    t.penup()
+    t.left(90)
+    t.forward(height + gap)
+    t.write(" " + str(height))
+    t.backward(height + gap)
+    t.right(90)
+    t.pendown()
+
+    t.fillcolor(chooseColor(height))
+    t.begin_fill()
+    t.left(90)
+    t.forward(height)
+    t.right(90)
+    t.forward(40)
+    t.right(90)
+    t.forward(height)
+    t.left(90)
+    t.end_fill()
+
+def barChart(data):
+    max_height = max(data)
+    min_height = min(data)
+    num_bars = len(data)
+    border = 10
+    gap = (max_height + border) / 25
+
+    wn = turtle.Screen()
+    wn.bgcolor("lightgreen")
+    right = 40 * num_bars + border
+    top = max_height + 4 + border
+    bottom = min(min_height,0) - border
+
+    wn.setworldcoordinates(-border, bottom, right, top)
+
+    t = turtle.Turtle()
+    t.color("blue")
+    t.pensize(3)
+
+    for height in data:
+        drawBar(t, height, gap)
+
+    wn.exitonclick()
+
+data = [48, -117, 200, -240, 160, -260, 220]
+barChart(data)
+
+# import math
+
+# def findHypo (side1, side2):
+#     hypotenuse = (side1**2 + side2**2)** 0.5
+#     return hypotenuse
+# print (findHypo(3,4))
